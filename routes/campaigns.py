@@ -5,10 +5,10 @@ campaigns_bp = Blueprint('campaigns', __name__, url_prefix='/api/campaigns')
 DEMO_CAMPAIGNS = [
     {
         'id': 1,
-        'name': 'מבצע קיץ 2026',
+        'name': 'מבצע טלוויזיות קיץ 2026',
         'status': 'פעיל',
         'channels': ['whatsapp', 'email'],
-        'products_count': 12,
+        'products_count': 6,
         'customers_count': 450,
         'sent': 420,
         'opened': 310,
@@ -17,7 +17,7 @@ DEMO_CAMPAIGNS = [
     },
     {
         'id': 2,
-        'name': 'השקת מוצר חדש',
+        'name': 'השקת שואב Dyson V15',
         'status': 'פעיל',
         'channels': ['whatsapp', 'sms', 'email'],
         'products_count': 1,
@@ -29,10 +29,10 @@ DEMO_CAMPAIGNS = [
     },
     {
         'id': 3,
-        'name': 'מבצע סוף חודש',
+        'name': 'חיסול מלאי מזגנים',
         'status': 'טיוטה',
         'channels': ['sms'],
-        'products_count': 8,
+        'products_count': 4,
         'customers_count': 200,
         'sent': 0,
         'opened': 0,
@@ -41,10 +41,10 @@ DEMO_CAMPAIGNS = [
     },
     {
         'id': 4,
-        'name': 'חג שבועות',
+        'name': 'מבצע מכונות כביסה ומייבשים',
         'status': 'הושלם',
         'channels': ['whatsapp', 'email'],
-        'products_count': 15,
+        'products_count': 8,
         'customers_count': 1200,
         'sent': 1200,
         'opened': 890,

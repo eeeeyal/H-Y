@@ -96,9 +96,9 @@ const BotPage = {
                         <div style="display:flex;flex-direction:column;gap:10px">
                             ${this.renderChatBubble('received', data.welcome_message)}
                             ${this.renderChatBubble('sent', 'מוצרים')}
-                            ${this.renderChatBubble('received', '📦 הנה המוצרים החמים שלנו:\n\n1. קפה טורקי - ₪24.90\n2. שמן זית כתית - ₪42.00\n3. חטיף אנרגיה - ₪6.50\n\nשלח מספר להזמנה!')}
+                            ${this.renderChatBubble('received', '📺 הנה המוצרים החמים שלנו:\n\n1. טלוויזיה Samsung 55" QLED - ₪3,490\n2. שואב רובוטי iRobot - ₪1,890\n3. מזגן Electra 1.5 כ"ס - ₪3,290\n\nשלח מספר לפרטים!')}
                             ${this.renderChatBubble('sent', '1')}
-                            ${this.renderChatBubble('received', '✅ מעולה! קפה טורקי 200 גרם נוסף לעגלה.\nכמות? (שלח מספר)')}
+                            ${this.renderChatBubble('received', '✅ בחירה מעולה! טלוויזיה Samsung 55" QLED 4K\n💰 מחיר: ₪3,490\n📦 במלאי: 45 יחידות\n\nכמה יחידות להזמין? (שלח מספר)')}
                         </div>
                     </div>
                 </div>

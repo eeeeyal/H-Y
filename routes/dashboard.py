@@ -13,7 +13,7 @@ def get_stats():
         'active_campaigns': 4,
         'total_customers': 3842,
         'total_products': 567,
-        'revenue_today': 48750,
+        'revenue_today': 487500,
         'daily_data': [
             {'date': '2026-05-28', 'sent': 180, 'opened': 132, 'orders': 21},
             {'date': '2026-05-29', 'sent': 210, 'opened': 155, 'orders': 28},

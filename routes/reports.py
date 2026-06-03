@@ -8,18 +8,18 @@ def get_summary():
     return jsonify({
         'period': '01/06/2026 - 03/06/2026',
         'top_products': [
-            {'name': 'קפה טורקי 200 גרם', 'orders': 45, 'revenue': 1120.50},
-            {'name': 'שמן זית כתית 750 מ"ל', 'orders': 38, 'revenue': 1596.00},
-            {'name': 'חטיף אנרגיה 50 גרם', 'orders': 32, 'revenue': 208.00},
-            {'name': 'מים מינרליים 1.5 ליטר', 'orders': 28, 'revenue': 137.20},
-            {'name': 'שוקולד מריר 100 גרם', 'orders': 22, 'revenue': 283.80},
+            {'name': 'טלוויזיה Samsung 55" QLED 4K', 'orders': 45, 'revenue': 157050.00},
+            {'name': 'שואב אבק רובוטי iRobot Roomba', 'orders': 38, 'revenue': 71820.00},
+            {'name': 'מזגן עילי Electra 1.5 כ"ס', 'orders': 32, 'revenue': 105280.00},
+            {'name': 'מכונת כביסה LG 9 ק"ג', 'orders': 28, 'revenue': 75320.00},
+            {'name': 'מיקרוגל Samsung 28 ליטר', 'orders': 22, 'revenue': 19580.00},
         ],
         'top_customers': [
-            {'name': 'מרכול השכונה', 'orders': 12, 'total': 2450.00},
-            {'name': 'סופר פרש', 'orders': 9, 'total': 1870.00},
-            {'name': 'פרש מרקט', 'orders': 8, 'total': 1650.00},
-            {'name': 'מינימרקט הזהב', 'orders': 7, 'total': 1420.00},
-            {'name': 'הכל בכיף', 'orders': 5, 'total': 980.00},
+            {'name': 'מחסני חשמל', 'orders': 12, 'total': 245000.00},
+            {'name': 'אלקטרה מוצרי חשמל', 'orders': 9, 'total': 187000.00},
+            {'name': 'איילון אלקטרוניקס', 'orders': 8, 'total': 165000.00},
+            {'name': 'שקם אלקטריק', 'orders': 7, 'total': 142000.00},
+            {'name': 'KSP מחשבים', 'orders': 5, 'total': 98000.00},
         ],
         'agent_performance': [
             {'name': 'ישראל כהן', 'sent': 320, 'orders': 48, 'revenue': 12400},
