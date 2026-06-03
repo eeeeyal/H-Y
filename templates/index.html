@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H&Y - מערכת קידום מכירות חכמה</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="logo-icon"><i class="fas fa-rocket"></i></span>
+                <span class="logo-text">H&Y</span>
+            </div>
+            <p class="logo-sub">קידום מכירות חכם</p>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#/dashboard" class="nav-item active" data-route="dashboard">
+                <i class="fas fa-th-large"></i><span>לוח בקרה</span>
+            </a>
+            <a href="#/products" class="nav-item" data-route="products">
+                <i class="fas fa-box-open"></i><span>מוצרים</span>
+            </a>
+            <a href="#/customers" class="nav-item" data-route="customers">
+                <i class="fas fa-users"></i><span>לקוחות</span>
+            </a>
+            <a href="#/campaigns" class="nav-item" data-route="campaigns">
+                <i class="fas fa-paper-plane"></i><span>קמפיינים</span>
+            </a>
+            <a href="#/bot" class="nav-item" data-route="bot">
+                <i class="fab fa-whatsapp"></i><span>בוט וואטסאפ</span>
+            </a>
+            <a href="#/reports" class="nav-item" data-route="reports">
+                <i class="fas fa-chart-bar"></i><span>דוחות</span>
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <div class="user-avatar"><i class="fas fa-user"></i></div>
+                <div>
+                    <div class="user-name">מנהל מערכת</div>
+                    <div class="user-role">אדמין</div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-bar">
+            <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+            <h1 class="page-title" id="pageTitle">לוח בקרה</h1>
+            <div class="top-bar-actions">
+                <div class="demo-badge">
+                    <i class="fas fa-eye"></i> מצב דמו
+                </div>
+            </div>
+        </header>
+        <div class="content-area" id="contentArea">
+            <!-- Dynamic content loaded here -->
+        </div>
+    </main>
+
+    <!-- Info Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modalTitle"></h3>
+                <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="modalOk">הבנתי</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/pages/dashboard.js"></script>
+    <script src="/static/js/pages/products.js"></script>
+    <script src="/static/js/pages/customers.js"></script>
+    <script src="/static/js/pages/campaigns.js"></script>
+    <script src="/static/js/pages/bot.js"></script>
+    <script src="/static/js/pages/reports.js"></script>
+</body>
+</html>
